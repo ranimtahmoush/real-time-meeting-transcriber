@@ -1,0 +1,6 @@
+flask
+faster-whisper
+sounddevice
+numpy
+requests
+tk
