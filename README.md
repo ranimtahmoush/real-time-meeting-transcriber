@@ -27,3 +27,14 @@ A real-time speech-to-text system for meetings using **Whisper**, **Flask**, and
 ### 1️⃣ Start the server
 ```bash
 python rt_meeting_server.py
+```
+### 2️⃣ Start a transcription client
+```bash
+python rt_client_transcriber.py
+```
+### 3️⃣ Start subtitle overlay
+```bash
+python subtitle_overlay_client.py
+```
+
+
