@@ -22,6 +22,19 @@ A real-time speech-to-text system for meetings using **Whisper**, **Flask**, and
 3. Transcripts are sent to a Flask server
 4. Subtitle UI polls the server and displays live captions
 
+## Prerequisites
+
+- Python 3 with Tkinter available for the subtitle overlay.
+- A microphone for the transcription client.
+
+Install the Python dependencies from the repository root:
+
+```sh
+python -m pip install -r requirements.txt
+```
+
+Start each component below in a separate terminal.
+
 ## ▶ How to Run
 
 ### 1️⃣ Start the server
@@ -36,5 +49,3 @@ python rt_client_transcriber.py
 ```bash
 python subtitle_overlay_client.py
 ```
-
-
